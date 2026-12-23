@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yzplushtoys.github.io/sitemap.xml

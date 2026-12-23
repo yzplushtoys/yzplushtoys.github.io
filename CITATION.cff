@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite the dataset page."
+type: dataset
+title: "Home Ka Crafts (Yangzhou Home Ka Crafts Co., Ltd.) — plush catalogue dataset"
+abstract: "6 product categories, 27 product types, and 70 styles (552 long-format CSV rows) from Yangzhou Home Ka Crafts Co., Ltd. (扬州居家嘉工艺品有限公司, brand Home Ka Crafts), Yangzhou, Jiangsu, China. Scope per ISO 9001: a manufacturer of plush toys, home pillows, blankets and craft gifts, and a supplier of slippers."
+authors:
+  - name: "Yangzhou Home Ka Crafts Co., Ltd."
+    website: "https://yzplushtoys.com/"
+    city: "Yangzhou"
+    country: "CN"
+version: "1cb57a027118"
+url: "https://yzplushtoys.com/data/"
+repository-code: "https://github.com/yzplushtoys/yzplushtoys.github.io"
+keywords:
+  - "Plush Toys"
+  - "Plush Home Textiles"
+  - "Plush Pet Toys & Beds"
+  - "Baby & Kids Soft Toys"
+  - "Designer & Collectible Plush"
+  - "Seasonal & Gift Plush"
+  - dataset

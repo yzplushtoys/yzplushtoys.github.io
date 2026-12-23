@@ -1,0 +1,2698 @@
+{
+  "name": "Home Ka Crafts plush catalogue",
+  "description": "Product categories, product types and styles published by Yangzhou Home Ka Crafts Co., Ltd. (Home Ka Crafts), Yangzhou, China: 6 categories, 27 product types and 70 styles, each value with its source.",
+  "url": "https://yzplushtoys.com/data/home-ka-plush-catalog.json",
+  "csv": "https://yzplushtoys.com/data/home-ka-plush-catalog.csv",
+  "page": "https://yzplushtoys.com/data/",
+  "version": "1cb57a027118",
+  "company": {
+    "name": "Home Ka Crafts",
+    "name_zh": "居家嘉工艺品",
+    "legal_name": "Yangzhou Home Ka Crafts Co., Ltd.",
+    "legal_name_zh": "扬州居家嘉工艺品有限公司",
+    "established": "2015-12-24",
+    "address": "No. 6, No. 20 Xiaoguanqiao Road, Weiyang Economic Development Zone, Hanjiang District, Yangzhou, Jiangsu 225000, China",
+    "address_zh": "江苏省扬州市邗江区维扬经济开发区小官桥路20号6（邮编：225000）",
+    "description": "a manufacturer of plush toys, home pillows, blankets and craft gifts, and a supplier of slippers",
+    "description_zh": "毛绒玩具、居家抱枕、毯子、工艺礼品的生产商，并供应拖鞋",
+    "services": [
+      "OEM",
+      "ODM"
+    ],
+    "facts": [
+      {
+        "key": "floorArea",
+        "label": "Factory floor area",
+        "value": "13,000 m²",
+        "source": "Company brochure, p. 3"
+      },
+      {
+        "key": "workshops",
+        "label": "Standardized workshops",
+        "value": "10+",
+        "source": "Company brochure, p. 2, 3"
+      },
+      {
+        "key": "equipment",
+        "label": "Production equipment",
+        "value": "500+",
+        "source": "Company brochure, p. 2"
+      },
+      {
+        "key": "employees",
+        "label": "Factory employees",
+        "value": "260+",
+        "source": "Company brochure, p. 3"
+      },
+      {
+        "key": "designTeam",
+        "label": "Design and pattern-making team",
+        "value": "30+",
+        "source": "Company brochure, p. 3"
+      },
+      {
+        "key": "monthlyCapacity",
+        "label": "Monthly capacity",
+        "value": "900,000 pieces",
+        "source": "Company brochure, p. 3"
+      },
+      {
+        "key": "annualOutput",
+        "label": "Annual output",
+        "value": "10,000,000+",
+        "source": "Company brochure, p. 2"
+      }
+    ],
+    "certificates": [
+      {
+        "id": "iso-9001",
+        "standard": "ISO 9001:2015 (GB/T 19001-2016)",
+        "scope": "Production of plush toys, home pillows, blankets, craft gifts, and sales of slippers",
+        "body": "CSI (中标研国联(北京)认证中心)",
+        "issued": "2025-12-04",
+        "valid_until": "2028-12-03"
+      }
+    ],
+    "audits": [
+      {
+        "id": "amfori-bsci",
+        "standard": "amfori BSCI",
+        "body": "LRQA",
+        "date": "2026-06-15",
+        "valid_until": "2027-07-01"
+      }
+    ],
+    "confirmed_practices": [
+      {
+        "key": "fabrics",
+        "text": "Crystal super soft plush fabric",
+        "source": "Company written reply"
+      },
+      {
+        "key": "fillings",
+        "text": "PP cotton and weighted beads",
+        "source": "Company written reply"
+      },
+      {
+        "key": "needleDetection",
+        "text": "Full pre-shipment needle detection on finished goods",
+        "source": "Company written reply"
+      },
+      {
+        "key": "nda",
+        "text": "Non-disclosure agreements (NDA) supported for buyer artwork and custom designs",
+        "source": "Company written reply"
+      }
+    ],
+    "email": "bellen@yzplushtoys.com",
+    "website": "https://yzplushtoys.com/"
+  },
+  "categories": [
+    {
+      "id": "original",
+      "slug": "plush-toys",
+      "name": {
+        "en": "Plush Toys",
+        "zh": "原创产品",
+        "ja": "ぬいぐるみ",
+        "de": "Plüschtiere",
+        "es": "Peluches"
+      },
+      "url": "https://yzplushtoys.com/products/plush-toys/",
+      "source": "Company brochure, p. 4",
+      "subtypes": [
+        {
+          "id": "original-animals",
+          "name": {
+            "en": "Animal plush",
+            "zh": "动物系列",
+            "ja": "動物ぬいぐるみ",
+            "de": "Tierplüsch",
+            "es": "Animales de peluche"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "original-stress-relief",
+          "name": {
+            "en": "Stress-relief plush",
+            "zh": "解压系列",
+            "ja": "ストレス解消ぬいぐるみ",
+            "de": "Anti-Stress-Plüsch",
+            "es": "Peluches antiestrés"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "original-storage",
+          "name": {
+            "en": "Storage plush",
+            "zh": "收纳系列",
+            "ja": "収納付きぬいぐるみ",
+            "de": "Aufbewahrungsplüsch",
+            "es": "Peluches de almacenamiento"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "original-sound",
+          "name": {
+            "en": "Plush with sound",
+            "zh": "发声系列",
+            "ja": "音声付きぬいぐるみ",
+            "de": "Plüsch mit Klangfunktion",
+            "es": "Peluches con sonido"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "original-pendants",
+          "name": {
+            "en": "Plush keychains & bag charms",
+            "zh": "挂件系列",
+            "ja": "ぬいぐるみキーホルダー・バッグチャーム",
+            "de": "Plüsch-Schlüsselanhänger & Taschenanhänger",
+            "es": "Llaveros de peluche y colgantes para bolsos"
+          },
+          "source": "Company brochure, p. 4"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "slug": "plush-home-textiles",
+      "name": {
+        "en": "Plush Home Textiles",
+        "zh": "家居用品",
+        "ja": "ぬいぐるみホームテキスタイル",
+        "de": "Plüsch-Heimtextilien",
+        "es": "Textiles de hogar en peluche"
+      },
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/",
+      "source": "Company brochure, p. 4",
+      "subtypes": [
+        {
+          "id": "home-pillows",
+          "name": {
+            "en": "Throw pillows & cushions",
+            "zh": "抱枕系列",
+            "ja": "クッション・抱き枕",
+            "de": "Dekokissen & Zierkissen",
+            "es": "Cojines decorativos y almohadones"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "home-plush-slippers",
+          "name": {
+            "en": "Plush slippers",
+            "zh": "毛绒拖鞋",
+            "ja": "ぬいぐるみスリッパ",
+            "de": "Plüschpantoffeln",
+            "es": "Pantuflas de peluche"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "home-neck-pillows",
+          "name": {
+            "en": "Neck pillows",
+            "zh": "颈枕系列",
+            "ja": "ネックピロー",
+            "de": "Nackenkissen",
+            "es": "Almohadas cervicales"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "home-blankets",
+          "name": {
+            "en": "Plush blankets",
+            "zh": "毛毯系列",
+            "ja": "ぬいぐるみブランケット",
+            "de": "Plüschdecken",
+            "es": "Mantas de peluche"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "home-decor",
+          "name": {
+            "en": "Plush home decor",
+            "zh": "家居装饰",
+            "ja": "ぬいぐるみインテリア雑貨",
+            "de": "Plüsch-Wohndekor",
+            "es": "Decoración de hogar en peluche"
+          },
+          "source": "Company brochure, p. 4"
+        }
+      ]
+    },
+    {
+      "id": "pet",
+      "slug": "plush-pet-toys",
+      "name": {
+        "en": "Plush Pet Toys & Beds",
+        "zh": "宠物玩具",
+        "ja": "ペット用ぬいぐるみ・ペットベッド",
+        "de": "Plüsch-Haustierspielzeug & -Betten",
+        "es": "Juguetes y camas para mascotas"
+      },
+      "url": "https://yzplushtoys.com/products/plush-pet-toys/",
+      "source": "Company brochure, p. 4",
+      "subtypes": [
+        {
+          "id": "pet-interactive",
+          "name": {
+            "en": "Interactive pet toys",
+            "zh": "互动系列",
+            "ja": "インタラクティブペットトイ",
+            "de": "Interaktives Haustierspielzeug",
+            "es": "Juguetes interactivos para mascotas"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "pet-chew-resistant",
+          "name": {
+            "en": "Pet toys for chewing",
+            "zh": "耐咬系列",
+            "ja": "噛む用ペットトイ",
+            "de": "Kauspielzeug für Haustiere",
+            "es": "Juguetes masticables para mascotas"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "pet-companion-dolls",
+          "name": {
+            "en": "Companion plush for pets",
+            "zh": "陪伴玩偶",
+            "ja": "ペット用コンパニオンドール",
+            "de": "Plüsch-Begleitfiguren für Haustiere",
+            "es": "Peluches de compañía para mascotas"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "pet-beds",
+          "name": {
+            "en": "Plush pet beds",
+            "zh": "宠物窝",
+            "ja": "ぬいぐるみペットベッド",
+            "de": "Plüsch-Haustierbetten",
+            "es": "Camas de peluche para mascotas"
+          },
+          "source": "Company brochure, p. 4"
+        }
+      ]
+    },
+    {
+      "id": "baby",
+      "slug": "baby-soft-toys",
+      "name": {
+        "en": "Baby & Kids Soft Toys",
+        "zh": "婴童玩具",
+        "ja": "ベビー・キッズ向けソフトトイ",
+        "de": "Baby- & Kinder-Stoffspielzeug",
+        "es": "Juguetes blandos para bebés y niños"
+      },
+      "url": "https://yzplushtoys.com/products/baby-soft-toys/",
+      "source": "Company brochure, p. 4",
+      "subtypes": [
+        {
+          "id": "baby-comforters",
+          "name": {
+            "en": "Comforter toys",
+            "zh": "安抚系列",
+            "ja": "ベビーコンフォータートイ",
+            "de": "Schmusetiere",
+            "es": "Muñecos de apego"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "baby-cloth-books",
+          "name": {
+            "en": "Soft cloth books",
+            "zh": "布书系列",
+            "ja": "布絵本",
+            "de": "Weiche Stoffbücher",
+            "es": "Libros blandos de tela"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "baby-educational",
+          "name": {
+            "en": "Educational soft toys",
+            "zh": "益智系列",
+            "ja": "知育ソフトトイ",
+            "de": "Pädagogisches Stoffspielzeug",
+            "es": "Juguetes blandos educativos"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "baby-crib-hangings",
+          "name": {
+            "en": "Hanging crib toys",
+            "zh": "床挂系列",
+            "ja": "ベビーベッドメリー・吊り下げトイ",
+            "de": "Babybett-Hängespielzeug",
+            "es": "Juguetes colgantes para cuna"
+          },
+          "source": "Company brochure, p. 4"
+        }
+      ]
+    },
+    {
+      "id": "trendy",
+      "slug": "designer-plush",
+      "name": {
+        "en": "Designer & Collectible Plush",
+        "zh": "潮流玩具",
+        "ja": "デザイナーズ・コレクタブルぬいぐるみ",
+        "de": "Designer- & Sammlerplüsch",
+        "es": "Peluches de diseñador y coleccionables"
+      },
+      "url": "https://yzplushtoys.com/products/designer-plush/",
+      "source": "Company brochure, p. 4",
+      "subtypes": [
+        {
+          "id": "trendy-blind-boxes",
+          "name": {
+            "en": "Blind box plush",
+            "zh": "盲盒系列",
+            "ja": "ブラインドボックスぬいぐるみ",
+            "de": "Blindbox-Plüsch",
+            "es": "Peluches en caja sorpresa"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "trendy-aroma",
+          "name": {
+            "en": "Scented plush",
+            "zh": "香薰系列",
+            "ja": "香り付きぬいぐるみ",
+            "de": "Duftplüsch",
+            "es": "Peluches con aroma"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "trendy-vinyl",
+          "name": {
+            "en": "Vinyl toys",
+            "zh": "搪胶系列",
+            "ja": "ソフビ・ビニールトイ",
+            "de": "Vinylfiguren",
+            "es": "Juguetes de vinilo"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "trendy-creative-design",
+          "name": {
+            "en": "Creative-design plush",
+            "zh": "创意设计",
+            "ja": "クリエイティブデザインぬいぐるみ",
+            "de": "Kreativdesign-Plüsch",
+            "es": "Peluches de diseño creativo"
+          },
+          "source": "Company brochure, p. 4"
+        }
+      ]
+    },
+    {
+      "id": "cultural",
+      "slug": "seasonal-gift-plush",
+      "name": {
+        "en": "Seasonal & Gift Plush",
+        "zh": "文创潮玩",
+        "ja": "シーズン・ギフト向けぬいぐるみ",
+        "de": "Saison- & Geschenkplüsch",
+        "es": "Peluches de temporada y de regalo"
+      },
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/",
+      "source": "Company brochure, p. 4",
+      "subtypes": [
+        {
+          "id": "cultural-functional-dolls",
+          "name": {
+            "en": "Functional plush dolls",
+            "zh": "功能玩偶",
+            "ja": "機能付きぬいぐるみ",
+            "de": "Funktionale Plüschfiguren",
+            "es": "Muñecos de peluche funcionales"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "cultural-festival-dolls",
+          "name": {
+            "en": "Festival dolls",
+            "zh": "节日玩偶",
+            "ja": "イベント・季節ドール",
+            "de": "Feiertagsfiguren",
+            "es": "Muñecos festivos"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "cultural-squishies",
+          "name": {
+            "en": "Squeeze toys",
+            "zh": "捏捏系列",
+            "ja": "スクイーズトイ",
+            "de": "Quetschspielzeug",
+            "es": "Juguetes comprimibles"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "cultural-pendants",
+          "name": {
+            "en": "Plush pendants",
+            "zh": "挂件系列",
+            "ja": "ぬいぐるみチャーム・ペンダント",
+            "de": "Plüsch-Anhänger",
+            "es": "Colgantes de peluche"
+          },
+          "source": "Company brochure, p. 4"
+        },
+        {
+          "id": "cultural-ornaments",
+          "name": {
+            "en": "Ornaments",
+            "zh": "摆件系列",
+            "ja": "オーナメント・置物",
+            "de": "Deko-Figuren",
+            "es": "Adornos"
+          },
+          "source": "Company brochure, p. 4"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "os-p001",
+      "slug": "brown-capybara-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/brown-capybara-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Brown capybara plush",
+        "zh": "棕色卡皮巴拉毛绒",
+        "ja": "ブラウン・カピバラぬいぐるみ",
+        "de": "Braunes Capybara-Plüschtier",
+        "es": "Peluche de capibara marrón"
+      },
+      "summary": {
+        "en": "Brown capybara plush listed in six sizes from 25 cm to 150 cm.",
+        "zh": "棕色卡皮巴拉毛绒，列有 25 至 150 厘米六个尺寸。",
+        "ja": "25 cmから150 cmまで六つのサイズを掲載しているブラウンのカピバラぬいぐるみ。",
+        "de": "Braunes Capybara-Plüschtier, aufgeführt in sechs Größen von 25 cm bis 150 cm.",
+        "es": "Peluche de capibara marrón listado en seis tamaños de 25 cm a 150 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "brown",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "25、35、45、70、100、150cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/brown-capybara-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p004",
+      "slug": "highland-cow",
+      "url": "https://yzplushtoys.com/products/plush-toys/highland-cow/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Fluffy Highland cow plush",
+        "zh": "蓬松高地牛毛绒玩偶",
+        "ja": "ふわふわハイランドカウぬいぐるみ",
+        "de": "Flauschiges Hochlandrind-Plüschtier",
+        "es": "Peluche esponjoso de vaca Highland"
+      },
+      "summary": {
+        "en": "Highland cow plush, 28 cm, listed in pink, white, black, brown and blue.",
+        "zh": "高地牛毛绒，28 厘米，列有粉、白、黑、棕、蓝五色。",
+        "ja": "28 cmのハイランドカウぬいぐるみ。ピンク、ホワイト、ブラック、ブラウン、ブルーを掲載。",
+        "de": "Hochlandrind-Plüschtier, 28 cm, aufgeführt in Rosa, Weiß, Schwarz, Braun und Blau.",
+        "es": "Peluche de vaca Highland, 28 cm, listado en rosa, blanco, negro, marrón y azul."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "pink、white、black、brown、blue",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "28cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/highland-cow-1.jpg",
+        "https://yzplushtoys.com/images/products/plush-toys/highland-cow-2.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p006",
+      "slug": "lying-bison-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/lying-bison-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Lying bison plush",
+        "zh": "趴姿野牛毛绒",
+        "ja": "寝そべりバイソンぬいぐるみ",
+        "de": "Liegendes Bison-Plüschtier",
+        "es": "Peluche de bisonte recostado"
+      },
+      "summary": {
+        "en": "Brown bison plush in a lying pose, listed in 30, 40 and 60 cm.",
+        "zh": "趴姿棕色野牛毛绒，列有 30、40、60 厘米。",
+        "ja": "寝そべり姿勢のブラウン・バイソンぬいぐるみ。30、40、60 cmを掲載。",
+        "de": "Braunes Bison-Plüschtier in liegender Pose, aufgeführt in 30, 40 und 60 cm.",
+        "es": "Peluche de bisonte marrón recostado, listado en 30, 40 y 60 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "brown",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "30cm、40cm、60cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/lying-bison-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p008",
+      "slug": "panda-with-bamboo-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/panda-with-bamboo-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Panda plush with bamboo",
+        "zh": "带竹子熊猫毛绒",
+        "ja": "竹付きパンダぬいぐるみ",
+        "de": "Panda-Plüschtier mit Bambus",
+        "es": "Peluche de panda con bambú"
+      },
+      "summary": {
+        "en": "Panda plush with a green bamboo stem, 20 × 20 × 30 cm.",
+        "zh": "抱绿色竹子的熊猫毛绒，20 × 20 × 30 厘米。",
+        "ja": "緑の竹を持ったパンダぬいぐるみ、20 × 20 × 30 cm。",
+        "de": "Panda-Plüschtier mit grünem Bambusstängel, 20 × 20 × 30 cm.",
+        "es": "Peluche de panda con tallo de bambú verde, 20 × 20 × 30 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "white、black、green",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "20*20*30cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/panda-with-bamboo-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p010",
+      "slug": "winged-unicorn-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/winged-unicorn-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Standing winged unicorn plush",
+        "zh": "站姿带翅独角兽毛绒",
+        "ja": "立ち姿・羽根付きユニコーンぬいぐるみ",
+        "de": "Stehendes geflügeltes Einhorn-Plüschtier",
+        "es": "Peluche de unicornio alado de pie"
+      },
+      "summary": {
+        "en": "Standing unicorn plush with wings. Listed sizes: 35, 45, 60 and 80 cm. Listed colors: pink, yellow and green.",
+        "zh": "站姿带翅独角兽毛绒。列有尺寸：35、45、60、80 厘米。列有颜色：粉、黄、绿。",
+        "ja": "羽根付きの立ち姿ユニコーンぬいぐるみ。掲載サイズ：35、45、60、80 cm。掲載カラー：ピンク、イエロー、グリーン。",
+        "de": "Stehendes Einhorn-Plüschtier mit Flügeln. Aufgeführte Größen: 35, 45, 60 und 80 cm. Aufgeführte Farben: Rosa, Gelb und Grün.",
+        "es": "Peluche de unicornio de pie con alas. Tamaños listados: 35, 45, 60 y 80 cm. Colores listados: rosa, amarillo y verde."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "pink、yellow、green",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "35cm、45cm、60cm、80cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/winged-unicorn-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p013",
+      "slug": "axolotl-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/axolotl-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Axolotl plush",
+        "zh": "六角恐龙毛绒",
+        "ja": "ウーパールーパーぬいぐるみ",
+        "de": "Axolotl-Plüschtier",
+        "es": "Peluche de ajolote"
+      },
+      "summary": {
+        "en": "Axolotl plush, 20 cm, listed in eight colors.",
+        "zh": "六角恐龙毛绒，20 厘米，列有八种颜色。",
+        "ja": "20 cmのウーパールーパーぬいぐるみ。八色を掲載。",
+        "de": "Axolotl-Plüschtier, 20 cm, aufgeführt in acht Farben.",
+        "es": "Peluche de ajolote, 20 cm, listado en ocho colores."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "pink、blue、green、orange、yellow、gray、purple、red",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "20cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/axolotl-plush-1.jpg",
+        "https://yzplushtoys.com/images/products/plush-toys/axolotl-plush-2.jpg",
+        "https://yzplushtoys.com/images/products/plush-toys/axolotl-plush-3.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p029",
+      "slug": "red-panda-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/red-panda-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Red panda plush",
+        "zh": "小熊猫毛绒",
+        "ja": "レッサーパンダぬいぐるみ",
+        "de": "Roter-Panda-Plüschtier",
+        "es": "Peluche de panda rojo"
+      },
+      "summary": {
+        "en": "Orange and brown red panda plush, 25 × 30 cm.",
+        "zh": "橙色与棕色的小熊猫毛绒玩偶，25 × 30 厘米。",
+        "ja": "オレンジとブラウンのレッサーパンダぬいぐるみ、25 × 30 cm。",
+        "de": "Orange-braunes Roter-Panda-Plüschtier, 25 × 30 cm.",
+        "es": "Peluche de panda rojo en naranja y marrón, 25 × 30 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "orange，brown",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "25*30cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/red-panda-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p030",
+      "slug": "raccoon-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/raccoon-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Raccoon plush",
+        "zh": "浣熊毛绒",
+        "ja": "アライグマぬいぐるみ",
+        "de": "Waschbär-Plüschtier",
+        "es": "Peluche de mapache"
+      },
+      "summary": {
+        "en": "Raccoon plush, 20 × 20 cm, listed in gray and yellow.",
+        "zh": "浣熊毛绒，20 × 20 厘米，列有灰、黄两色。",
+        "ja": "20 × 20 cmのアライグマぬいぐるみ。グレーとイエローを掲載。",
+        "de": "Waschbär-Plüschtier, 20 × 20 cm, aufgeführt in Grau und Gelb.",
+        "es": "Peluche de mapache, 20 × 20 cm, listado en gris y amarillo."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "gray，yellow",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "20*20cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/raccoon-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p044",
+      "slug": "husky-fox-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/#husky-fox-plush",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Husky and fox plush in denim outfits",
+        "zh": "牛仔装哈士奇与狐狸毛绒",
+        "ja": "デニム衣装のハスキー＆キツネぬいぐるみ",
+        "de": "Husky- und Fuchs-Plüschtiere in Jeans-Outfits",
+        "es": "Peluches de husky y zorro con ropa vaquera"
+      },
+      "summary": {
+        "en": "A husky plush and a fox plush in denim outfits.",
+        "zh": "穿牛仔服饰的哈士奇与狐狸毛绒。",
+        "ja": "デニム衣装を着用したハスキーとキツネのぬいぐるみ。",
+        "de": "Ein Husky-Plüschtier und ein Fuchs-Plüschtier in Jeans-Outfits.",
+        "es": "Un peluche de husky y un peluche de zorro vestidos con prendas vaqueras."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/husky-fox-plush-1.jpg",
+        "https://yzplushtoys.com/images/products/plush-toys/husky-fox-plush-2.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p109",
+      "slug": "panda-watermelon-hat-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/#panda-watermelon-hat-plush",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Panda plush with watermelon hat",
+        "zh": "西瓜帽熊猫毛绒",
+        "ja": "スイカ帽子のパンダぬいぐるみ",
+        "de": "Panda-Plüschtier mit Wassermelonenhut",
+        "es": "Peluche de panda con gorro de sandía"
+      },
+      "summary": {
+        "en": "Panda plush wearing a watermelon hat.",
+        "zh": "戴西瓜帽的熊猫毛绒。",
+        "ja": "スイカ帽子をかぶったパンダぬいぐるみ。",
+        "de": "Panda-Plüschtier mit einem Wassermelonenhut.",
+        "es": "Peluche de panda con un gorro de sandía."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/panda-watermelon-hat-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p114",
+      "slug": "rainbow-teddy-bear",
+      "url": "https://yzplushtoys.com/products/plush-toys/#rainbow-teddy-bear",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Rainbow teddy bear plush",
+        "zh": "彩虹泰迪熊毛绒",
+        "ja": "レインボーテディベアぬいぐるみ",
+        "de": "Regenbogen-Teddybär-Plüschtier",
+        "es": "Oso de peluche arcoíris"
+      },
+      "summary": {
+        "en": "Teddy bear plush in rainbow colors.",
+        "zh": "彩虹色泰迪熊毛绒。",
+        "ja": "レインボーカラーのテディベアぬいぐるみ。",
+        "de": "Teddybär-Plüschtier in Regenbogenfarben.",
+        "es": "Oso de peluche en colores arcoíris."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/rainbow-teddy-bear-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p122",
+      "slug": "sitting-capybara-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/#sitting-capybara-plush",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Sitting capybara plush",
+        "zh": "坐姿卡皮巴拉毛绒",
+        "ja": "お座りカピバラぬいぐるみ",
+        "de": "Sitzendes Capybara-Plüschtier",
+        "es": "Peluche de capibara sentado"
+      },
+      "summary": {
+        "en": "Brown capybara plush in a sitting pose.",
+        "zh": "坐姿棕色卡皮巴拉毛绒。",
+        "ja": "お座り姿勢のブラウン・カピバラぬいぐるみ。",
+        "de": "Braunes Capybara-Plüschtier in sitzender Pose.",
+        "es": "Peluche de capibara marrón en postura sentada."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "brown",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/sitting-capybara-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p128",
+      "slug": "panda-holding-bamboo-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/#panda-holding-bamboo-plush",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Panda plush holding bamboo",
+        "zh": "抱竹子熊猫毛绒",
+        "ja": "竹を抱えたパンダぬいぐるみ",
+        "de": "Panda-Plüschtier mit Bambus in den Pfoten",
+        "es": "Peluche de panda sosteniendo bambú"
+      },
+      "summary": {
+        "en": "Black-and-white panda plush holding green bamboo.",
+        "zh": "黑白熊猫毛绒，抱着绿色竹子。",
+        "ja": "緑の竹を抱えた白黒のパンダぬいぐるみ。",
+        "de": "Schwarz-weißes Panda-Plüschtier, das grünen Bambus hält.",
+        "es": "Peluche de panda blanco y negro sosteniendo bambú verde."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/panda-holding-bamboo-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p134",
+      "slug": "axolotl-plush-three-colors",
+      "url": "https://yzplushtoys.com/products/plush-toys/#axolotl-plush-three-colors",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Axolotl plush (apricot, pink, yellow)",
+        "zh": "六角恐龙毛绒（杏、粉、黄）",
+        "ja": "ウーパールーパーぬいぐるみ（アプリコット・ピンク・イエロー）",
+        "de": "Axolotl-Plüschtier (Apricot, Rosa, Gelb)",
+        "es": "Peluche de ajolote (albaricoque, rosa, amarillo)"
+      },
+      "summary": {
+        "en": "Axolotl plush listed in apricot, pink and yellow.",
+        "zh": "六角恐龙毛绒，列有杏色、粉色、黄色。",
+        "ja": "アプリコット、ピンク、イエローを掲載しているウーパールーパーぬいぐるみ。",
+        "de": "Axolotl-Plüschtier, aufgeführt in Apricot, Rosa und Gelb.",
+        "es": "Peluche de ajolote listado en albaricoque, rosa y amarillo."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Apricot,Pink,Yellow",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/axolotl-plush-three-colors-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p135",
+      "slug": "green-spotted-salamander-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/#green-spotted-salamander-plush",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Green spotted salamander plush",
+        "zh": "绿斑蝾螈毛绒",
+        "ja": "グリーン斑点サンショウウオぬいぐるみ",
+        "de": "Grünes geflecktes Salamander-Plüschtier",
+        "es": "Peluche de salamandra verde con manchas"
+      },
+      "summary": {
+        "en": "Salamander plush in green with spots.",
+        "zh": "绿色带斑点的蝾螈毛绒。",
+        "ja": "緑地に斑点模様が入ったサンショウウオぬいぐるみ。",
+        "de": "Salamander-Plüschtier in Grün mit Flecken.",
+        "es": "Peluche de salamandra verde con manchas."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Green Spot",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/green-spotted-salamander-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p136",
+      "slug": "rainbow-whale-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/rainbow-whale-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Rainbow whale plush",
+        "zh": "彩虹鲸鱼毛绒",
+        "ja": "レインボークジラぬいぐるみ",
+        "de": "Regenbogen-Wal-Plüschtier",
+        "es": "Peluche de ballena arcoíris"
+      },
+      "summary": {
+        "en": "Whale plush with a rainbow, listed in pink and yellow.",
+        "zh": "带彩虹的鲸鱼毛绒，列有粉、黄两色。",
+        "ja": "レインボーモチーフ付きのクジラぬいぐるみ。ピンクとイエローを掲載。",
+        "de": "Wal-Plüschtier mit Regenbogen, aufgeführt in Rosa und Gelb.",
+        "es": "Peluche de ballena con arcoíris, listado en rosa y amarillo."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Pink,Yellow",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/rainbow-whale-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p140",
+      "slug": "poodle-bow-tie-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/poodle-bow-tie-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Poodle plush with bow tie",
+        "zh": "蝴蝶结贵宾犬毛绒",
+        "ja": "蝶ネクタイ付きプードルぬいぐるみ",
+        "de": "Pudel-Plüschtier mit Fliege",
+        "es": "Peluche de caniche con pajarita"
+      },
+      "summary": {
+        "en": "Poodle plush with a bow tie. Listed sizes: 22, 33 and 45 cm. Listed colors: light brown and dark brown.",
+        "zh": "系蝴蝶结的贵宾犬毛绒。列有尺寸：22、33、45 厘米。列有颜色：浅棕、深棕。",
+        "ja": "蝶ネクタイを着けたプードルぬいぐるみ。掲載サイズ：22、33、45 cm。掲載カラー：ライトブラウン、ダークブラウン。",
+        "de": "Pudel-Plüschtier mit Fliege. Aufgeführte Größen: 22, 33 und 45 cm. Aufgeführte Farben: Hellbraun und Dunkelbraun.",
+        "es": "Peluche de caniche con pajarita. Tamaños listados: 22, 33 y 45 cm. Colores listados: marrón claro y marrón oscuro."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Light Brown / Dark Brown",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "22cm / 33cm / 45cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/poodle-bow-tie-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p141",
+      "slug": "bread-shaped-dog-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/bread-shaped-dog-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Bread-shaped dog plush",
+        "zh": "面包造型小狗毛绒",
+        "ja": "パン型ドッグぬいぐるみ",
+        "de": "Hunde-Plüschtier in Brotform",
+        "es": "Peluche de perro con forma de pan"
+      },
+      "summary": {
+        "en": "Brown bread-shaped dog plush. Listed sizes: 30 and 40 cm.",
+        "zh": "棕色面包造型小狗毛绒。列有尺寸：30、40 厘米。",
+        "ja": "ブラウンのパン型ドッグぬいぐるみ。掲載サイズ：30、40 cm。",
+        "de": "Braunes Hunde-Plüschtier in Brotform. Aufgeführte Größen: 30 und 40 cm.",
+        "es": "Peluche de perro marrón con forma de pan. Tamaños listados: 30 y 40 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "brown",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "30cm、40cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/bread-shaped-dog-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p002",
+      "slug": "capybara-plush-charms",
+      "url": "https://yzplushtoys.com/products/plush-toys/capybara-plush-charms/",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Capybara plush charms",
+        "zh": "卡皮巴拉毛绒挂件",
+        "ja": "カピバラぬいぐるみチャーム",
+        "de": "Capybara-Plüsch-Anhänger",
+        "es": "Colgantes de peluche de capibara"
+      },
+      "summary": {
+        "en": "Brown capybara plush charms, 15 × 15 cm.",
+        "zh": "棕色卡皮巴拉毛绒挂件，15 × 15 厘米。",
+        "ja": "ブラウンのカピバラぬいぐるみチャーム、15 × 15 cm。",
+        "de": "Braune Capybara-Plüsch-Anhänger, 15 × 15 cm.",
+        "es": "Colgantes de peluche de capibara marrón, 15 × 15 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "brown",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "15*15cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/capybara-plush-charms-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p007",
+      "slug": "panda-plush-keychain",
+      "url": "https://yzplushtoys.com/products/plush-toys/panda-plush-keychain/",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Panda plush keychain",
+        "zh": "熊猫毛绒钥匙扣",
+        "ja": "パンダぬいぐるみキーホルダー",
+        "de": "Panda-Plüsch-Schlüsselanhänger",
+        "es": "Llavero de peluche de panda"
+      },
+      "summary": {
+        "en": "White panda plush keychain, 10 cm.",
+        "zh": "白色熊猫毛绒钥匙扣，10 厘米。",
+        "ja": "ホワイトのパンダぬいぐるみキーホルダー、10 cm。",
+        "de": "Weißer Panda-Plüsch-Schlüsselanhänger, 10 cm.",
+        "es": "Llavero de peluche de panda blanco, 10 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "white",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "10cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/panda-plush-keychain-1.jpg",
+        "https://yzplushtoys.com/images/products/plush-toys/panda-plush-keychain-2.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p014",
+      "slug": "pink-axolotl-keychain",
+      "url": "https://yzplushtoys.com/products/plush-toys/#pink-axolotl-keychain",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Pink axolotl plush keychain",
+        "zh": "粉色六角恐龙毛绒钥匙扣",
+        "ja": "ピンク・ウーパールーパーぬいぐるみキーホルダー",
+        "de": "Rosa Axolotl-Plüsch-Schlüsselanhänger",
+        "es": "Llavero de peluche de ajolote rosa"
+      },
+      "summary": {
+        "en": "Pink axolotl plush keychain.",
+        "zh": "粉色六角恐龙毛绒钥匙扣。",
+        "ja": "ピンクのウーパールーパーぬいぐるみキーホルダー。",
+        "de": "Rosa Axolotl-Plüsch-Schlüsselanhänger.",
+        "es": "Llavero de peluche de ajolote rosa."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "pink",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/pink-axolotl-keychain-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p016",
+      "slug": "cat-with-fish-keychain",
+      "url": "https://yzplushtoys.com/products/plush-toys/cat-with-fish-keychain/",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Cat with fish plush keychain",
+        "zh": "抱鱼猫咪毛绒钥匙扣",
+        "ja": "魚を抱えたネコぬいぐるみキーホルダー",
+        "de": "Katze-mit-Fisch-Plüsch-Schlüsselanhänger",
+        "es": "Llavero de peluche de gato con pez"
+      },
+      "summary": {
+        "en": "Cat plush keychain holding a fish, 13 cm, listed in white, black, blue and orange.",
+        "zh": "抱鱼的猫咪毛绒钥匙扣，13 厘米，列有白、黑、蓝、橙四色。",
+        "ja": "魚を抱えたネコのぬいぐるみキーホルダー、13 cm。ホワイト、ブラック、ブルー、オレンジを掲載。",
+        "de": "Katzen-Plüsch-Schlüsselanhänger mit Fisch, 13 cm, aufgeführt in Weiß, Schwarz, Blau und Orange.",
+        "es": "Llavero de peluche de gato sosteniendo un pez, 13 cm, listado en blanco, negro, azul y naranja."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "white、black、blue、orange",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "13cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/cat-with-fish-keychain-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p024",
+      "slug": "floral-sheep-charm",
+      "url": "https://yzplushtoys.com/products/plush-toys/floral-sheep-charm/",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Floral sheep plush charm",
+        "zh": "花卉图案小羊毛绒挂件",
+        "ja": "花柄ひつじぬいぐるみチャーム",
+        "de": "Schaf-Plüsch-Anhänger mit Blumenmuster",
+        "es": "Colgante de peluche de oveja floral"
+      },
+      "summary": {
+        "en": "Sheep plush charm with a floral pattern, 40 g, listed in pink, white and brown.",
+        "zh": "带花卉图案的小羊毛绒挂件，40 克，列有粉、白、棕三色。",
+        "ja": "花柄デザインのひつじぬいぐるみチャーム、40 g。ピンク、ホワイト、ブラウンを掲載。",
+        "de": "Schaf-Plüsch-Anhänger mit Blumenmuster, 40 g, aufgeführt in Rosa, Weiß und Braun.",
+        "es": "Colgante de peluche de oveja con estampado floral, 40 g, listado en rosa, blanco y marrón."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "pink、white、brown",
+          "source": "Company website"
+        },
+        {
+          "key": "weight",
+          "value": "40g",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/floral-sheep-charm-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p034",
+      "slug": "baby-elephant-keychain",
+      "url": "https://yzplushtoys.com/products/plush-toys/baby-elephant-keychain/",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Baby elephant plush keychain",
+        "zh": "小象毛绒钥匙扣",
+        "ja": "子ゾウぬいぐるみキーホルダー",
+        "de": "Babyelefant-Plüsch-Schlüsselanhänger",
+        "es": "Llavero de peluche de elefante bebé"
+      },
+      "summary": {
+        "en": "Baby elephant plush keychain, 12 cm, listed in white, blue, yellow and red.",
+        "zh": "小象毛绒钥匙扣，12 厘米，列有白、蓝、黄、红四色。",
+        "ja": "12 cmの子ゾウぬいぐるみキーホルダー。ホワイト、ブルー、イエロー、レッドを掲載。",
+        "de": "Babyelefant-Plüsch-Schlüsselanhänger, 12 cm, aufgeführt in Weiß, Blau, Gelb und Rot.",
+        "es": "Llavero de peluche de elefante bebé, 12 cm, listado en blanco, azul, amarillo y rojo."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "white,blue,yellow,red",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "12cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/baby-elephant-keychain-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p039",
+      "slug": "gingham-bunny-charm",
+      "url": "https://yzplushtoys.com/products/plush-toys/gingham-bunny-charm/",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Gingham bunny plush charm",
+        "zh": "格纹兔毛绒挂件",
+        "ja": "ギンガムチェックうさぎぬいぐるみチャーム",
+        "de": "Karierter Hasen-Plüsch-Anhänger",
+        "es": "Colgante de peluche de conejo a cuadros vichy"
+      },
+      "summary": {
+        "en": "Bunny plush charm in gingham, 18 cm, listed in red, yellow and blue.",
+        "zh": "格纹兔毛绒挂件，18 厘米，列有红、黄、蓝三色。",
+        "ja": "ギンガムチェック柄のうさぎぬいぐるみチャーム、18 cm。レッド、イエロー、ブルーを掲載。",
+        "de": "Hasen-Plüsch-Anhänger im Vichy-Karo, 18 cm, aufgeführt in Rot, Gelb und Blau.",
+        "es": "Colgante de peluche de conejo en estampado vichy, 18 cm, listado en rojo, amarillo y azul."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "red、yellow、blue",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "18cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/gingham-bunny-charm-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p054",
+      "slug": "teddy-bear-keychain",
+      "url": "https://yzplushtoys.com/products/plush-toys/teddy-bear-keychain/",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Teddy bear plush keychain",
+        "zh": "泰迪熊毛绒钥匙扣",
+        "ja": "テディベアぬいぐるみキーホルダー",
+        "de": "Teddybär-Plüsch-Schlüsselanhänger",
+        "es": "Llavero de oso de peluche"
+      },
+      "summary": {
+        "en": "Teddy bear plush keychain, 10 cm, in an orange, white or navy blue shirt.",
+        "zh": "泰迪熊毛绒钥匙扣，10 厘米，穿橙色、白色或藏青色上衣。",
+        "ja": "オレンジ、ホワイト、またはネイビーのシャツを着た10 cmのテディベアぬいぐるみキーホルダー。",
+        "de": "Teddybär-Plüsch-Schlüsselanhänger, 10 cm, im orangefarbenen, weißen oder marineblauen Shirt.",
+        "es": "Llavero de oso de peluche, 10 cm, con camiseta naranja, blanca o azul marino."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Orange Shirt, White Shirt, Navy Blue Shirt",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "10cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/teddy-bear-keychain-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p067",
+      "slug": "parrot-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/parrot-plush/",
+      "category": "original",
+      "name": {
+        "en": "Parrot plush",
+        "zh": "鹦鹉毛绒",
+        "ja": "オウムぬいぐるみ",
+        "de": "Papageien-Plüschtier",
+        "es": "Peluche de loro"
+      },
+      "summary": {
+        "en": "Parrot plush listed in blue, red and green.",
+        "zh": "鹦鹉毛绒，列有蓝、红、绿三色。",
+        "ja": "ブルー、レッド、グリーンを掲載しているオウムぬいぐるみ。",
+        "de": "Papageien-Plüschtier, aufgeführt in Blau, Rot und Grün.",
+        "es": "Peluche de loro listado en azul, rojo y verde."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Blue,Red,Green",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/parrot-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p068",
+      "slug": "teddy-bear-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/#teddy-bear-plush",
+      "category": "original",
+      "name": {
+        "en": "Teddy bear plush",
+        "zh": "泰迪熊毛绒",
+        "ja": "テディベアぬいぐるみ",
+        "de": "Teddybär-Plüschtier",
+        "es": "Oso de peluche"
+      },
+      "summary": {
+        "en": "Teddy bear plush.",
+        "zh": "泰迪熊毛绒。",
+        "ja": "テディベアぬいぐるみ。",
+        "de": "Teddybär-Plüschtier.",
+        "es": "Oso de peluche."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/teddy-bear-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p017",
+      "slug": "lying-cat-pillow",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/lying-cat-pillow/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Lying cat plush pillow",
+        "zh": "趴姿猫咪毛绒抱枕",
+        "ja": "寝そべりネコぬいぐるみクッション",
+        "de": "Liegendes Katzen-Plüschkissen",
+        "es": "Cojín de peluche de gato recostado"
+      },
+      "summary": {
+        "en": "Cat-shaped plush pillow in a lying pose. Listed sizes: 30 and 50 cm. Listed colors: gray, black, orange and white.",
+        "zh": "趴姿猫咪造型的毛绒抱枕。列有尺寸：30、50 厘米。列有颜色：灰、黑、橙、白。",
+        "ja": "寝そべり姿勢のネコ型ぬいぐるみクッション。掲載サイズ：30、50 cm。掲載カラー：グレー、ブラック、オレンジ、ホワイト。",
+        "de": "Plüschkissen in Form einer liegenden Katze. Aufgeführte Größen: 30 und 50 cm. Aufgeführte Farben: Grau, Schwarz, Orange und Weiß.",
+        "es": "Cojín de peluche con forma de gato recostado. Tamaños listados: 30 y 50 cm. Colores listados: gris, negro, naranja y blanco."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "gray、black、orange、white",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "30cm、50cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/lying-cat-pillow-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p020",
+      "slug": "jack-russell-terrier-cushion",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/jack-russell-terrier-cushion/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Jack Russell terrier cushion",
+        "zh": "杰克罗素梗抱枕",
+        "ja": "ジャックラッセルテリア・クッション",
+        "de": "Jack-Russell-Terrier-Kissen",
+        "es": "Cojín de terrier Jack Russell"
+      },
+      "summary": {
+        "en": "White Jack Russell terrier cushion. Listed sizes: 15 and 40 cm.",
+        "zh": "白色杰克罗素梗抱枕。列有尺寸：15、40 厘米。",
+        "ja": "ホワイトのジャックラッセルテリア・クッション。掲載サイズ：15、40 cm。",
+        "de": "Weißes Jack-Russell-Terrier-Kissen. Aufgeführte Größen: 15 und 40 cm.",
+        "es": "Cojín blanco de terrier Jack Russell. Tamaños listados: 15 y 40 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "white",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "15cm,40cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/jack-russell-terrier-cushion-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p031",
+      "slug": "shark-whale-pillows",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/shark-whale-pillows/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Shark and whale plush pillows",
+        "zh": "鲨鱼与鲸鱼毛绒抱枕",
+        "ja": "サメ＆クジラぬいぐるみクッション",
+        "de": "Hai- und Wal-Plüschkissen",
+        "es": "Cojines de peluche de tiburón y ballena"
+      },
+      "summary": {
+        "en": "Shark-shaped and whale-shaped plush pillows; the listed colors are dark blue tie-dye and light blue tie-dye.",
+        "zh": "鲨鱼造型与鲸鱼造型毛绒抱枕；列有颜色：深蓝扎染、浅蓝扎染。",
+        "ja": "サメ型とクジラ型のぬいぐるみクッション。掲載カラーはダークブルータイダイ、ライトブルータイダイ。",
+        "de": "Plüschkissen in Hai- und Walform; die aufgeführten Farben sind Dunkelblau-Batik und Hellblau-Batik.",
+        "es": "Cojines de peluche con forma de tiburón y de ballena; los colores listados son azul oscuro tie-dye y azul claro tie-dye."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Dark blue tie-dye, Light blue tie-dye",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/shark-whale-pillows-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p070",
+      "slug": "bubble-tea-pillow",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/bubble-tea-pillow/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Bubble tea plush pillow",
+        "zh": "珍珠奶茶杯毛绒抱枕",
+        "ja": "タピオカミルクティーぬいぐるみクッション",
+        "de": "Bubble-Tea-Plüschkissen",
+        "es": "Cojín de peluche de té de burbujas"
+      },
+      "summary": {
+        "en": "Plush pillow shaped as a bubble tea cup, listed in yellow, green and pink.",
+        "zh": "珍珠奶茶杯造型毛绒抱枕，列有黄、绿、粉三色。",
+        "ja": "タピオカミルクティーカップ型のぬいぐるみクッション。イエロー、グリーン、ピンクを掲載。",
+        "de": "Plüschkissen in Form eines Bubble-Tea-Bechers, aufgeführt in Gelb, Grün und Rosa.",
+        "es": "Cojín de peluche con forma de vaso de té de burbujas, listado en amarillo, verde y rosa."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Yellow,Green,Pink",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/bubble-tea-pillow-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p071",
+      "slug": "capybara-bubble-tea-pillow",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/capybara-bubble-tea-pillow/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Capybara bubble tea plush pillow",
+        "zh": "卡皮巴拉珍珠奶茶毛绒抱枕",
+        "ja": "カピバラ・タピオカミルクティーぬいぐるみクッション",
+        "de": "Capybara-Bubble-Tea-Plüschkissen",
+        "es": "Cojín de peluche de capibara té de burbujas"
+      },
+      "summary": {
+        "en": "Capybara bubble tea plush pillow listed in pink, purple, green and yellow.",
+        "zh": "卡皮巴拉珍珠奶茶毛绒抱枕，列有粉、紫、绿、黄四色。",
+        "ja": "ピンク、パープル、グリーン、イエローを掲載しているカピバラ・タピオカミルクティーぬいぐるみクッション。",
+        "de": "Capybara-Bubble-Tea-Plüschkissen, aufgeführt in Rosa, Violett, Grün und Gelb.",
+        "es": "Cojín de peluche de capibara té de burbujas listado en rosa, morado, verde y amarillo."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Pink，Purple，Green，Yellow",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/capybara-bubble-tea-pillow-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p092",
+      "slug": "mooncake-plush-pillow",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/mooncake-plush-pillow/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Mooncake plush pillow",
+        "zh": "月饼毛绒抱枕",
+        "ja": "月餅ぬいぐるみクッション",
+        "de": "Mondkuchen-Plüschkissen",
+        "es": "Cojín de peluche pastel de luna"
+      },
+      "summary": {
+        "en": "Mooncake-shaped plush pillow, 40 cm, with Chinese lettering.",
+        "zh": "月饼造型毛绒抱枕，40 厘米，带有中文字样。",
+        "ja": "中国語文字入りの40 cm月餅型ぬいぐるみクッション。",
+        "de": "Plüschkissen in Mondkuchenform, 40 cm, mit chinesischer Beschriftung.",
+        "es": "Cojín de peluche con forma de pastel de luna, 40 cm, con caracteres chinos."
+      },
+      "attributes": [
+        {
+          "key": "size",
+          "value": "40cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/mooncake-plush-pillow-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p095",
+      "slug": "double-happiness-pillow",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/double-happiness-pillow/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Double happiness plush pillow",
+        "zh": "囍字毛绒抱枕",
+        "ja": "双喜（囍）モチーフぬいぐるみクッション",
+        "de": "Doppelglück-Plüschkissen",
+        "es": "Cojín de peluche doble felicidad"
+      },
+      "summary": {
+        "en": "Plush pillow with the 囍 (double happiness) character and a cherry motif, 37 × 28 cm.",
+        "zh": "带“囍”字与樱桃图案的毛绒抱枕，37 × 28 厘米。",
+        "ja": "「囍」の文字とチェリーモチーフをあしらったぬいぐるみクッション、37 × 28 cm。",
+        "de": "Plüschkissen mit dem Schriftzeichen 囍 (Doppelglück) und Kirschmotiv, 37 × 28 cm.",
+        "es": "Cojín de peluche con el carácter 囍 (doble felicidad) y motivo de cerezas, 37 × 28 cm."
+      },
+      "attributes": [
+        {
+          "key": "size",
+          "value": "37 × 28 cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/double-happiness-pillow-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p132",
+      "slug": "sleepy-unicorn-cushion",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/sleepy-unicorn-cushion/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Sleepy unicorn plush cushion",
+        "zh": "睡眼惺忪的独角兽毛绒靠垫",
+        "ja": "眠そうなユニコーンぬいぐるみクッション",
+        "de": "Schläfriges Einhorn-Plüschkissen",
+        "es": "Cojín de peluche de unicornio dormilón"
+      },
+      "summary": {
+        "en": "Sleepy unicorn cushion. Listed sizes: 30 and 60 cm. Listed colors: white, pink, green and blue.",
+        "zh": "睡眼惺忪的独角兽靠垫。列有尺寸：30、60 厘米。列有颜色：白、粉、绿、蓝。",
+        "ja": "眠そうな表情のユニコーンクッション。掲載サイズ：30、60 cm。掲載カラー：ホワイト、ピンク、グリーン、ブルー。",
+        "de": "Schläfriges Einhorn-Kissen. Aufgeführte Größen: 30 und 60 cm. Aufgeführte Farben: Weiß, Rosa, Grün und Blau.",
+        "es": "Cojín de unicornio dormilón. Tamaños listados: 30 y 60 cm. Colores listados: blanco, rosa, verde y azul."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "white、pink、green、blue",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "30cm、60cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/sleepy-unicorn-cushion-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p097",
+      "slug": "bee-bear-plush-slippers",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/bee-bear-plush-slippers/",
+      "category": "home",
+      "subtype": "home-plush-slippers",
+      "name": {
+        "en": "Bee bear plush slippers",
+        "zh": "蜜蜂小熊毛绒拖鞋",
+        "ja": "ミツバチくまぬいぐるみスリッパ",
+        "de": "Bienen-Bär-Plüschpantoffeln",
+        "es": "Pantuflas de peluche de oso con abeja"
+      },
+      "summary": {
+        "en": "Plush house slippers shaped as a light yellow bear with a yellow bee ornament.",
+        "zh": "浅黄色小熊造型毛绒拖鞋，饰黄色小蜜蜂。",
+        "ja": "黄色いミツバチ飾りを付けたライトイエローのクマ型ぬいぐるみスリッパ。",
+        "de": "Plüsch-Hausschuhe in Form eines hellgelben Bären mit gelbem Bienen-Ornament.",
+        "es": "Pantuflas de casa de peluche con forma de oso amarillo claro y adorno de abeja amarilla."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/bee-bear-plush-slippers-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p063",
+      "slug": "maple-ginkgo-leaf-plush",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/#maple-ginkgo-leaf-plush",
+      "category": "home",
+      "subtype": "home-decor",
+      "name": {
+        "en": "Maple and ginkgo leaf plush",
+        "zh": "枫叶银杏叶毛绒",
+        "ja": "カエデ＆イチョウ葉ぬいぐるみ",
+        "de": "Ahorn- und Ginkgoblatt-Plüsch",
+        "es": "Peluche de hoja de arce y ginkgo"
+      },
+      "summary": {
+        "en": "Plush maple and ginkgo leaves.",
+        "zh": "枫叶与银杏叶造型毛绒。",
+        "ja": "カエデの葉とイチョウの葉をかたどったぬいぐるみ。",
+        "de": "Ahorn- und Ginkgoblätter aus Plüsch.",
+        "es": "Hojas de arce y ginkgo en peluche."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/maple-ginkgo-leaf-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p119",
+      "slug": "plush-flower-bouquet",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/#plush-flower-bouquet",
+      "category": "home",
+      "subtype": "home-decor",
+      "name": {
+        "en": "Plush flower bouquet",
+        "zh": "毛绒花束",
+        "ja": "ぬいぐるみ花束",
+        "de": "Plüsch-Blumenstrauß",
+        "es": "Ramo de flores de peluche"
+      },
+      "summary": {
+        "en": "Bouquet of plush flowers.",
+        "zh": "毛绒花朵扎成的花束。",
+        "ja": "ぬいぐるみのお花を束ねた花束。",
+        "de": "Strauß aus Plüschblumen.",
+        "es": "Ramo elaborado con flores de peluche."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/plush-flower-bouquet-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p098",
+      "slug": "shark-pineapple-pet-beds",
+      "url": "https://yzplushtoys.com/products/plush-pet-toys/#shark-pineapple-pet-beds",
+      "category": "pet",
+      "subtype": "pet-beds",
+      "name": {
+        "en": "Shark and pineapple pet beds",
+        "zh": "鲨鱼与菠萝毛绒宠物窝",
+        "ja": "サメ＆パイナップル・ペットベッド",
+        "de": "Hai- und Ananas-Haustierbetten",
+        "es": "Camas para mascotas de tiburón y piña"
+      },
+      "summary": {
+        "en": "Plush pet beds shaped as a shark and as a pineapple.",
+        "zh": "鲨鱼造型与菠萝造型的毛绒宠物窝。",
+        "ja": "サメ型とパイナップル型のぬいぐるみペットベッド。",
+        "de": "Plüsch-Haustierbetten in Hai- und Ananasform.",
+        "es": "Camas de peluche para mascotas con forma de tiburón y de piña."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-pet-toys/shark-pineapple-pet-beds-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p102",
+      "slug": "carrot-dog-toy-with-rope",
+      "url": "https://yzplushtoys.com/products/plush-pet-toys/carrot-dog-toy-with-rope/",
+      "category": "pet",
+      "name": {
+        "en": "Carrot-shaped dog toy with rope",
+        "zh": "带绳的胡萝卜造型狗玩具",
+        "ja": "ロープ付きニンジン型ドッグトイ",
+        "de": "Karottenförmiges Hundespielzeug mit Seil",
+        "es": "Juguete para perro de zanahoria con cuerda"
+      },
+      "summary": {
+        "en": "Orange carrot-shaped dog toy with rope, 3 × 19 cm.",
+        "zh": "带绳的橙色胡萝卜造型狗玩具，3 × 19 厘米。",
+        "ja": "ロープ付きのオレンジ色ニンジン型ドッグトイ、3 × 19 cm。",
+        "de": "Orangefarbenes Hundespielzeug in Karottenform mit Seil, 3 × 19 cm.",
+        "es": "Juguete para perro con forma de zanahoria naranja y cuerda, 3 × 19 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "orange",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "3*19cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-pet-toys/carrot-dog-toy-with-rope-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p103",
+      "slug": "yellow-duck-dog-toy",
+      "url": "https://yzplushtoys.com/products/plush-pet-toys/yellow-duck-dog-toy/",
+      "category": "pet",
+      "subtype": "pet-interactive",
+      "name": {
+        "en": "Duck plush dog toy",
+        "zh": "鸭子毛绒狗玩具",
+        "ja": "アヒルぬいぐるみドッグトイ",
+        "de": "Enten-Plüsch-Hundespielzeug",
+        "es": "Juguete de peluche de pato para perro"
+      },
+      "summary": {
+        "en": "Yellow duck plush dog toy in small, medium and large.",
+        "zh": "黄色鸭子毛绒狗玩具，分小、中、大三个尺寸。",
+        "ja": "S・M・Lサイズ展開の黄色いアヒルぬいぐるみドッグトイ。",
+        "de": "Gelbes Enten-Plüsch-Hundespielzeug in Klein, Mittel und Groß.",
+        "es": "Juguete de peluche amarillo de pato para perro en tamaños pequeño, mediano y grande."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "yellow",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "small、medium、large",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-pet-toys/yellow-duck-dog-toy-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p045",
+      "slug": "animal-plush-in-diapers",
+      "url": "https://yzplushtoys.com/products/baby-soft-toys/animal-plush-in-diapers/",
+      "category": "baby",
+      "name": {
+        "en": "Animal plush in diapers",
+        "zh": "穿尿布的动物毛绒",
+        "ja": "おむつ姿の動物ぬいぐるみ",
+        "de": "Tier-Plüschtiere mit Windel",
+        "es": "Peluches de animales en pañales"
+      },
+      "summary": {
+        "en": "Puppy, elephant and fox plush, each wearing a diaper.",
+        "zh": "穿尿布的小狗、小象与狐狸毛绒。",
+        "ja": "それぞれおむつを着けた子犬、ゾウ、キツネのぬいぐるみ。",
+        "de": "Welpen-, Elefanten- und Fuchs-Plüschtiere, jeweils mit Windel.",
+        "es": "Peluches de cachorro, elefante y zorro, cada uno con pañal."
+      },
+      "attributes": [
+        {
+          "key": "styles",
+          "value": "Puppy，Elephant，Fox",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/baby-soft-toys/animal-plush-in-diapers-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p025",
+      "slug": "eggplant-penguin-plush",
+      "url": "https://yzplushtoys.com/products/designer-plush/eggplant-penguin-plush/",
+      "category": "trendy",
+      "subtype": "trendy-creative-design",
+      "name": {
+        "en": "Eggplant penguin plush",
+        "zh": "茄子企鹅毛绒",
+        "ja": "ナス・ペンギンぬいぐるみ",
+        "de": "Auberginen-Pinguin-Plüschtier",
+        "es": "Peluche de pingüino berenjena"
+      },
+      "summary": {
+        "en": "Purple eggplant penguin plush in 30, 60 and 90 cm.",
+        "zh": "紫色茄子企鹅毛绒，30、60、90 厘米。",
+        "ja": "パープルのナス・ペンギンぬいぐるみ、30、60、90 cm。",
+        "de": "Violettes Auberginen-Pinguin-Plüschtier in 30, 60 und 90 cm.",
+        "es": "Peluche morado de pingüino berenjena en 30, 60 y 90 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "purple",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "30cm、60cm、90cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/designer-plush/eggplant-penguin-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p065",
+      "slug": "cheese-plush-pillow",
+      "url": "https://yzplushtoys.com/products/designer-plush/#cheese-plush-pillow",
+      "category": "trendy",
+      "subtype": "trendy-creative-design",
+      "name": {
+        "en": "Cheese plush pillow",
+        "zh": "奶酪毛绒抱枕",
+        "ja": "チーズぬいぐるみクッション",
+        "de": "Käse-Plüschkissen",
+        "es": "Cojín de peluche de queso"
+      },
+      "summary": {
+        "en": "Plush pillow shaped as a wedge of cheese.",
+        "zh": "楔形奶酪块造型毛绒抱枕。",
+        "ja": "くさび形のチーズをかたどったぬいぐるみクッション。",
+        "de": "Plüschkissen in Form eines Käsestücks.",
+        "es": "Cojín de peluche con forma de cuña de queso."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/designer-plush/cheese-plush-pillow-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p062",
+      "slug": "onigiri-plush-keychain",
+      "url": "https://yzplushtoys.com/products/designer-plush/#onigiri-plush-keychain",
+      "category": "trendy",
+      "subtype": "trendy-creative-design",
+      "name": {
+        "en": "Onigiri plush keychain",
+        "zh": "饭团毛绒钥匙扣",
+        "ja": "おにぎりぬいぐるみキーホルダー",
+        "de": "Onigiri-Plüsch-Schlüsselanhänger",
+        "es": "Llavero de peluche onigiri"
+      },
+      "summary": {
+        "en": "Plush keychain shaped as an onigiri rice ball.",
+        "zh": "饭团造型毛绒钥匙扣。",
+        "ja": "おにぎり型のぬいぐるみキーホルダー。",
+        "de": "Plüsch-Schlüsselanhänger in Form eines Onigiri-Reisbällchens.",
+        "es": "Llavero de peluche con forma de bola de arroz onigiri."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/designer-plush/onigiri-plush-keychain-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p101",
+      "slug": "capsule-plush-charm",
+      "url": "https://yzplushtoys.com/products/designer-plush/capsule-plush-charm/",
+      "category": "trendy",
+      "subtype": "trendy-creative-design",
+      "name": {
+        "en": "Capsule-shaped plush charm",
+        "zh": "胶囊造型毛绒挂件",
+        "ja": "カプセル型ぬいぐるみチャーム",
+        "de": "Kapselförmiger Plüsch-Anhänger",
+        "es": "Colgante de peluche con forma de cápsula"
+      },
+      "summary": {
+        "en": "Pink capsule-shaped plush charm, 5.5 cm.",
+        "zh": "粉色胶囊造型毛绒挂件，5.5 厘米。",
+        "ja": "ピンクのカプセル型ぬいぐるみチャーム、5.5 cm。",
+        "de": "Rosa Plüsch-Anhänger in Kapselform, 5.5 cm.",
+        "es": "Colgante de peluche rosa con forma de cápsula, 5.5 cm."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "pink",
+          "source": "Company website"
+        },
+        {
+          "key": "size",
+          "value": "5.5cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/designer-plush/capsule-plush-charm-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p042",
+      "slug": "red-snake-plush",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#red-snake-plush",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Red snake plush",
+        "zh": "红色小蛇毛绒",
+        "ja": "レッド・ヘビぬいぐるみ",
+        "de": "Rotes Schlangen-Plüschtier",
+        "es": "Peluche de serpiente roja"
+      },
+      "summary": {
+        "en": "Red snake plush.",
+        "zh": "红色小蛇毛绒。",
+        "ja": "赤いヘビのぬいぐるみ。",
+        "de": "Rotes Schlangen-Plüschtier.",
+        "es": "Peluche de serpiente roja."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/red-snake-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p059",
+      "slug": "pumpkin-plush-keychain",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/pumpkin-plush-keychain/",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Pumpkin plush keychain",
+        "zh": "南瓜毛绒钥匙扣",
+        "ja": "カボチャぬいぐるみキーホルダー",
+        "de": "Kürbis-Plüsch-Schlüsselanhänger",
+        "es": "Llavero de peluche de calabaza"
+      },
+      "summary": {
+        "en": "Pumpkin plush keychain, 5 cm.",
+        "zh": "南瓜毛绒钥匙扣，5 厘米。",
+        "ja": "5 cmのカボチャぬいぐるみキーホルダー。",
+        "de": "Kürbis-Plüsch-Schlüsselanhänger, 5 cm.",
+        "es": "Llavero de peluche de calabaza, 5 cm."
+      },
+      "attributes": [
+        {
+          "key": "size",
+          "value": "5cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/pumpkin-plush-keychain-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p075",
+      "slug": "gingerbread-house-pillow",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/gingerbread-house-pillow/",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Gingerbread house plush pillow",
+        "zh": "姜饼屋毛绒抱枕",
+        "ja": "ジンジャーブレッドハウスぬいぐるみクッション",
+        "de": "Lebkuchenhaus-Plüschkissen",
+        "es": "Cojín de peluche casa de jengibre"
+      },
+      "summary": {
+        "en": "Gingerbread house pillow with a brown house body and a white roof.",
+        "zh": "姜饼屋造型抱枕，棕色屋身，白色屋顶。",
+        "ja": "ブラウンの壁面と白い屋根を持つジンジャーブレッドハウス型クッション。",
+        "de": "Lebkuchenhaus-Kissen mit braunem Hauskörper und weißem Dach.",
+        "es": "Cojín con forma de casa de jengibre, cuerpo marrón y techo blanco."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Brown house body, white sherpa snow roof",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/gingerbread-house-pillow-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p078",
+      "slug": "pumpkin-ghost-plush",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/pumpkin-ghost-plush/",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Pumpkin ghost plush",
+        "zh": "南瓜小鬼毛绒",
+        "ja": "カボチャおばけぬいぐるみ",
+        "de": "Kürbisgeist-Plüschtier",
+        "es": "Peluche de fantasma calabaza"
+      },
+      "summary": {
+        "en": "Pumpkin ghost plush in 20 and 30 cm.",
+        "zh": "南瓜小鬼毛绒，20、30 厘米。",
+        "ja": "20 cmおよび30 cmのカボチャおばけぬいぐるみ。",
+        "de": "Kürbisgeist-Plüschtier in 20 und 30 cm.",
+        "es": "Peluche de fantasma calabaza en 20 y 30 cm."
+      },
+      "attributes": [
+        {
+          "key": "size",
+          "value": "20cm / 30cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/pumpkin-ghost-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p079",
+      "slug": "eyeball-plush",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#eyeball-plush",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Eyeball plush",
+        "zh": "眼球毛绒",
+        "ja": "目玉ぬいぐるみ",
+        "de": "Augapfel-Plüsch",
+        "es": "Peluche de globo ocular"
+      },
+      "summary": {
+        "en": "Eyeball plush, 15 cm.",
+        "zh": "眼球造型毛绒，15 厘米。",
+        "ja": "15 cmの目玉ぬいぐるみ。",
+        "de": "Augapfel-Plüsch, 15 cm.",
+        "es": "Peluche de globo ocular, 15 cm."
+      },
+      "attributes": [
+        {
+          "key": "size",
+          "value": "15cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/eyeball-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p082",
+      "slug": "teddy-bear-with-heart",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#teddy-bear-with-heart",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Teddy bear with heart",
+        "zh": "抱爱心泰迪熊",
+        "ja": "ハートを抱えたテディベア",
+        "de": "Teddybär mit Herz",
+        "es": "Oso de peluche con corazón"
+      },
+      "summary": {
+        "en": "Teddy bear holding a heart with a Valentine message.",
+        "zh": "抱着爱心的泰迪熊，爱心上写有情人节寄语。",
+        "ja": "バレンタインメッセージ入りのハートを抱えたテディベア。",
+        "de": "Teddybär mit einem Herz samt Valentinstags-Botschaft.",
+        "es": "Oso de peluche sosteniendo un corazón con mensaje de San Valentín."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/teddy-bear-with-heart-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p083",
+      "slug": "red-heart-plush",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#red-heart-plush",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Red heart plush",
+        "zh": "红色爱心毛绒",
+        "ja": "レッドハートぬいぐるみ",
+        "de": "Rotes Herz-Plüschkissen",
+        "es": "Peluche de corazón rojo"
+      },
+      "summary": {
+        "en": "Red heart-shaped plush.",
+        "zh": "红色爱心造型毛绒。",
+        "ja": "赤いハート型のぬいぐるみ。",
+        "de": "Rotes Plüschprodukt in Herzform.",
+        "es": "Peluche rojo con forma de corazón."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/red-heart-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p084",
+      "slug": "best-mom-teddy-bear",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#best-mom-teddy-bear",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Best Mom Ever teddy bear",
+        "zh": "“BEST MOM EVER”围兜泰迪熊",
+        "ja": "「BEST MOM EVER」テディベア",
+        "de": "Teddybär „Best Mom Ever“",
+        "es": "Oso de peluche Best Mom Ever"
+      },
+      "summary": {
+        "en": "Teddy bear with a bib reading BEST MOM EVER.",
+        "zh": "围兜印有 BEST MOM EVER 的泰迪熊。",
+        "ja": "「BEST MOM EVER」と記されたスタイを着けたテディベア。",
+        "de": "Teddybär mit einem Lätzchen mit der Aufschrift BEST MOM EVER.",
+        "es": "Oso de peluche con babero impreso con BEST MOM EVER."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/best-mom-teddy-bear-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p088",
+      "slug": "easter-chick-bunny-ears",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#easter-chick-bunny-ears",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Easter chick with bunny ears",
+        "zh": "戴兔耳的复活节小鸡毛绒玩偶",
+        "ja": "うさぎ耳付きイースターひよこぬいぐるみ",
+        "de": "Osterküken mit Hasenohren",
+        "es": "Pollito de Pascua con orejas de conejo"
+      },
+      "summary": {
+        "en": "Chick plush with bunny ears holding an egg.",
+        "zh": "戴兔耳、抱着蛋的小鸡毛绒玩偶。",
+        "ja": "うさぎ耳を付けてタマゴを抱えたひよこぬいぐるみ。",
+        "de": "Küken-Plüschtier mit Hasenohren, das ein Ei hält.",
+        "es": "Peluche de pollito con orejas de conejo sosteniendo un huevo."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/easter-chick-bunny-ears-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p115",
+      "slug": "teddy-bears-with-hearts",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/teddy-bears-with-hearts/",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Teddy bears with hearts",
+        "zh": "抱爱心的泰迪熊款式",
+        "ja": "ハートを抱えたテディベアシリーズ",
+        "de": "Teddybären mit Herzen",
+        "es": "Osos de peluche con corazones"
+      },
+      "summary": {
+        "en": "Teddy bears holding hearts, listed in pink and red.",
+        "zh": "抱爱心的泰迪熊，列有粉、红两色。",
+        "ja": "ハートを抱えたテディベア。ピンクとレッドを掲載。",
+        "de": "Teddybären mit Herzen, aufgeführt in Rosa und Rot.",
+        "es": "Osos de peluche sosteniendo corazones, listados en rosa y rojo."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Pink,Red",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/teddy-bears-with-hearts-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p111",
+      "slug": "crochet-cat-keychain",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/crochet-cat-keychain/",
+      "category": "cultural",
+      "subtype": "cultural-pendants",
+      "name": {
+        "en": "Crochet cat keychain",
+        "zh": "钩织猫咪钥匙扣",
+        "ja": "かぎ針編みネコ・キーホルダー",
+        "de": "Gehäkelter Katzen-Schlüsselanhänger",
+        "es": "Llavero de gato de ganchillo"
+      },
+      "summary": {
+        "en": "Crocheted cat keychain listed in black and white.",
+        "zh": "钩织猫咪钥匙扣，列有黑、白两色。",
+        "ja": "ブラックとホワイトを掲載しているかぎ針編みのネコ・キーホルダー。",
+        "de": "Gehäkelter Katzen-Schlüsselanhänger, aufgeführt in Schwarz und Weiß.",
+        "es": "Llavero de gato tejido a ganchillo listado en blanco y negro."
+      },
+      "attributes": [
+        {
+          "key": "color",
+          "value": "Black,White",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/crochet-cat-keychain-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p113",
+      "slug": "crochet-bunny-dolls",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#crochet-bunny-dolls",
+      "category": "cultural",
+      "subtype": "cultural-ornaments",
+      "name": {
+        "en": "Crochet bunny dolls",
+        "zh": "钩织兔子玩偶",
+        "ja": "かぎ針編みうさぎドール",
+        "de": "Gehäkelte Hasenfiguren",
+        "es": "Muñecos de conejo de ganchillo"
+      },
+      "summary": {
+        "en": "Crocheted bunny dolls.",
+        "zh": "钩织兔子玩偶。",
+        "ja": "かぎ針編みのうさぎドール。",
+        "de": "Gehäkelte Hasenfiguren.",
+        "es": "Muñecos de conejo tejidos a ganchillo."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/crochet-bunny-dolls-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p027",
+      "slug": "graduation-penguin-plush",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/graduation-penguin-plush/",
+      "category": "cultural",
+      "name": {
+        "en": "Graduation penguin plush",
+        "zh": "毕业企鹅毛绒",
+        "ja": "卒業ペンギンぬいぐるみ",
+        "de": "Absolventen-Pinguin-Plüschtier",
+        "es": "Peluche de pingüino graduado"
+      },
+      "summary": {
+        "en": "Graduation penguin plush, 22 cm.",
+        "zh": "毕业企鹅毛绒，22 厘米。",
+        "ja": "22 cmの卒業ペンギンぬいぐるみ。",
+        "de": "Absolventen-Pinguin-Plüschtier, 22 cm.",
+        "es": "Peluche de pingüino de graduación, 22 cm."
+      },
+      "attributes": [
+        {
+          "key": "size",
+          "value": "22cm",
+          "source": "Company website"
+        }
+      ],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/graduation-penguin-plush-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "os-p056",
+      "slug": "dessert-bunny-plush-house",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#dessert-bunny-plush-house",
+      "category": "cultural",
+      "name": {
+        "en": "Dessert bunny plush house",
+        "zh": "甜品兔毛绒小屋",
+        "ja": "デザートうさぎぬいぐるみハウス",
+        "de": "Dessert-Hasen-Plüschhaus",
+        "es": "Casita de peluche de conejos y postres"
+      },
+      "summary": {
+        "en": "Dessert-themed plush house with bunnies.",
+        "zh": "甜品主题的兔子毛绒小屋。",
+        "ja": "デザートをテーマにしたうさぎ付きぬいぐるみハウス。",
+        "de": "Plüschhaus im Dessert-Design mit Hasen.",
+        "es": "Casita de peluche temática de postres con conejos."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/dessert-bunny-plush-house-1.jpg"
+      ],
+      "source": "Company website"
+    },
+    {
+      "id": "hk-crochet-long-leg-bunny",
+      "slug": "crochet-long-leg-bunny",
+      "url": "https://yzplushtoys.com/products/plush-toys/#crochet-long-leg-bunny",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Crocheted long-legged bunnies",
+        "zh": "钩织长腿兔",
+        "ja": "かぎ針編み足長うさぎ",
+        "de": "Gehäkelte Langbein-Hasen",
+        "es": "Conejos de patas largas de ganchillo"
+      },
+      "summary": {
+        "en": "Four crocheted long-legged bunnies in brown, gray-blue, pink and cream; the brown one has black eyes, the others embroidered closed eyes.",
+        "zh": "四只钩织长腿兔，棕、灰蓝、粉、奶白四色；棕色款为黑眼，其余为刺绣闭眼。",
+        "ja": "ブラウン、グレーブルー、ピンク、クリームの四体のかぎ針編み足長うさぎ。ブラウンは黒目、その他は刺繍の閉じ目。",
+        "de": "Vier gehäkelte Langbein-Hasen in Braun, Graublau, Rosa und Creme; der braune Hase hat schwarze Augen, die übrigen gestickte geschlossene Augen.",
+        "es": "Cuatro conejos de patas largas tejidos a ganchillo en marrón, azul grisáceo, rosa y crema; el marrón tiene ojos negros y los demás llevan ojos cerrados bordados."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/crochet-long-leg-bunny-1.jpg"
+      ],
+      "source": "Company product photos"
+    },
+    {
+      "id": "hk-potted-plant-pun-plush",
+      "slug": "potted-plant-pun-plush",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/#potted-plant-pun-plush",
+      "category": "home",
+      "subtype": "home-decor",
+      "name": {
+        "en": "Potted plant plush with pun card",
+        "zh": "禁止蕉绿盆栽毛绒",
+        "ja": "ダジャレタグ付き鉢植えぬいぐるみ",
+        "de": "Topfpflanzen-Plüsch mit Wortspiel-Anhänger",
+        "es": "Peluche de planta en maceta con tarjeta de juego de palabras"
+      },
+      "summary": {
+        "en": "Potted plant plush with green leaves in a brown pot and a hanging card printed 禁止蕉绿 (a banana pun on \"no worrying allowed\") with a banana picture.",
+        "zh": "绿叶棕盆的盆栽毛绒，挂牌印“禁止蕉绿”和香蕉图案。",
+        "ja": "茶色の鉢に緑の葉をあしらった鉢植えぬいぐるみ。「禁止蕉绿」（「焦慮禁止」とバナナを掛けた言葉遊び）とバナナ絵柄のタグ付き。",
+        "de": "Topfpflanzen-Plüsch mit grünen Blättern im braunen Topf und einem Hängeetikett mit Aufdruck 禁止蕉绿 (ein chinesisches Bananen-Wortspiel für „keine Sorgen erlaubt“) sowie Bananenmotiv.",
+        "es": "Peluche de planta en maceta con hojas verdes en maceta marrón y tarjeta colgante impresa con 禁止蕉绿 (juego de palabras con plátano que significa \"prohibido preocuparse\") junto a una ilustración de plátano."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/potted-plant-pun-plush-1.jpg"
+      ],
+      "source": "Company product photos"
+    },
+    {
+      "id": "hk-horse-shaped-plush-holder",
+      "slug": "horse-shaped-plush-holder",
+      "url": "https://yzplushtoys.com/products/designer-plush/#horse-shaped-plush-holder",
+      "category": "trendy",
+      "subtype": "trendy-creative-design",
+      "name": {
+        "en": "Horse-shaped plush holder",
+        "zh": "万事如意马形毛绒收纳件",
+        "ja": "馬型ぬいぐるみホルダー",
+        "de": "Pferdeförmiger Plüsch-Halter",
+        "es": "Soporte de peluche con forma de caballo"
+      },
+      "summary": {
+        "en": "Cream horse-shaped plush holder with a brown mane and tail and a red diamond patch embroidered 万事如意 (\"may everything go as you wish\"), holding three stick props.",
+        "zh": "奶油色马形毛绒收纳件，棕色鬃毛与尾巴，红色菱形贴布绣“万事如意”，插三根条状道具。",
+        "ja": "茶色のたてがみと尻尾、赤いひし形ワッペンに「万事如意」（万事思い通りになるように）の刺繍を施し、三本のスティック小物を差したクリーム色の馬型ぬいぐるみホルダー。",
+        "de": "Cremefarbener pferdeförmiger Plüsch-Halter mit brauner Mähne und braunem Schweif sowie rotem Rauten-Aufnäher mit Stickerei 万事如意 („möge alles nach Wunsch gelingen“), bestückt mit drei Stab-Requisiten.",
+        "es": "Soporte de peluche color crema con forma de caballo, crin y cola marrones y parche romboidal rojo bordado con 万事如意 (\"que todo salga según sus deseos\"), sosteniendo tres varillas decorativas."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/designer-plush/horse-shaped-plush-holder-1.jpg"
+      ],
+      "source": "Company product photos"
+    },
+    {
+      "id": "hk-mooncake-rabbit-cushions",
+      "slug": "mooncake-rabbit-cushions",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/#mooncake-rabbit-cushions",
+      "category": "cultural",
+      "subtype": "cultural-festival-dolls",
+      "name": {
+        "en": "Mooncake cushions with rabbit",
+        "zh": "月饼兔抱枕",
+        "ja": "うさぎ乗せ月餅クッション",
+        "de": "Mondkuchen-Kissen mit Hase",
+        "es": "Cojines pastel de luna con conejo"
+      },
+      "summary": {
+        "en": "Two yellow mooncake-shaped cushions, each topped with a white rabbit; one is embroidered 花好月圆 (\"blooming flowers, full moon\"), the other carries a red longevity medallion.",
+        "zh": "两件黄色月饼造型抱枕，顶部各卧一只白兔；一件绣“花好月圆”，另一件带红色寿字团花。",
+        "ja": "上に白うさぎを乗せた二つの黄色い月餅型クッション。一方は「花好月圆」（花咲き満月輝く円満の意）の刺繍入り、もう一方は赤い寿字メダリオン付き。",
+        "de": "Zwei gelbe Kissen in Mondkuchenform, jeweils mit einem weißen Hasen obenauf; eines trägt die Stickerei 花好月圆 („blühende Blumen, voller Mond“), das andere ein rotes Langlebigkeits-Medaillon.",
+        "es": "Dos cojines amarillos con forma de pastel de luna, cada uno coronado por un conejo blanco; uno lleva bordado 花好月圆 (\"flores en plenitud y luna llena\") y el otro un medallón rojo de longevidad."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/mooncake-rabbit-cushions-1.jpg"
+      ],
+      "source": "Company product photos"
+    },
+    {
+      "id": "hk-fabric-elephant-plush",
+      "slug": "fabric-elephant-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/#fabric-elephant-plush",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Fabric elephant plush",
+        "zh": "布面大象",
+        "ja": "ファブリック・ゾウぬいぐるみ",
+        "de": "Stoff-Elefanten-Plüschtier",
+        "es": "Peluche de elefante en tela"
+      },
+      "summary": {
+        "en": "Sitting elephant plush in linen-look fabric, with large brown-trimmed ears and brown feet.",
+        "zh": "坐姿大象毛绒，仿亚麻质感布面，棕色包边大耳朵与棕色脚掌。",
+        "ja": "リネン調生地を用いたお座り姿勢のゾウぬいぐるみ。茶色の縁取りが入った大きな耳と茶色の足裏が特徴。",
+        "de": "Sitzendes Elefanten-Plüschtier aus Stoff in Leinenoptik mit großen braun eingefassten Ohren und braunen Füßen.",
+        "es": "Peluche de elefante sentado en tela de aspecto lino, con grandes orejas ribeteadas en marrón y patas marrones."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/fabric-elephant-plush-1.jpg"
+      ],
+      "source": "Company product photos"
+    },
+    {
+      "id": "hk-goat-head-plush-charm",
+      "slug": "goat-head-plush-charm",
+      "url": "https://yzplushtoys.com/products/plush-toys/#goat-head-plush-charm",
+      "category": "original",
+      "subtype": "original-pendants",
+      "name": {
+        "en": "Goat head plush charm",
+        "zh": "羊羊得亿羊头挂件",
+        "ja": "ヤギ頭ぬいぐるみチャーム",
+        "de": "Ziegenkopf-Plüsch-Anhänger",
+        "es": "Colgante de peluche de cabeza de cabra"
+      },
+      "summary": {
+        "en": "White goat head charm with yellow curved horns, a red scarf and a gold-colored coin embroidered 羊羊得亿 (a pun wishing great wealth), on a yellow braided strap with a gold-colored key ring.",
+        "zh": "白色山羊头毛绒挂件，黄色弯角，红围巾，金色钱币绣“羊羊得亿”，配黄色编织挂绳与金色钥匙环。",
+        "ja": "黄色く曲がった角と赤いマフラー、「羊羊得亿」（豊かな財を願う言葉遊び）を刺繍した金色コイン付きの白いヤギ頭チャーム。黄色い編みストラップと金色キーリング仕様。",
+        "de": "Weißer Ziegenkopf-Anhänger mit gelben gebogenen Hörnern, rotem Schal und goldfarbener Münze mit Stickerei 羊羊得亿 (ein Wortspiel als Wunsch für großen Wohlstand) an einem gelben geflochtenen Band mit goldfarbenem Schlüsselring.",
+        "es": "Colgante de cabeza de cabra blanca con cuernos curvos amarillos, bufanda roja y moneda dorada bordada con 羊羊得亿 (juego de palabras que desea prosperidad), con cordón trenzado amarillo y anilla dorada."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/goat-head-plush-charm-1.jpg"
+      ],
+      "source": "Company product photos"
+    },
+    {
+      "id": "hk-potted-tree-plush-keychains",
+      "slug": "potted-tree-plush-keychains",
+      "url": "https://yzplushtoys.com/products/seasonal-gift-plush/potted-tree-plush-keychains/",
+      "category": "cultural",
+      "subtype": "cultural-pendants",
+      "name": {
+        "en": "Potted tree plush keychains",
+        "zh": "盆栽树造型毛绒钥匙扣",
+        "ja": "鉢植えツリー型ぬいぐるみキーホルダー",
+        "de": "Topfbaum-Plüsch-Schlüsselanhänger",
+        "es": "Llaveros de peluche de árbol en maceta"
+      },
+      "summary": {
+        "en": "Two potted-tree plush keychains, a blue pot embroidered RELAX and a green pot embroidered YOU WILL BE RICH, with blessing tags and letter beads.",
+        "zh": "两件盆栽树造型毛绒钥匙扣：蓝盆绣 RELAX，绿盆绣 YOU WILL BE RICH，挂有祝福吊牌与字母珠。",
+        "ja": "「RELAX」刺繍入りの青い鉢と「YOU WILL BE RICH」刺繍入りの緑の鉢の二つの鉢植えツリー型ぬいぐるみキーホルダー。祝福タグとアルファベットビーズ付き。",
+        "de": "Zwei Topfbaum-Plüsch-Schlüsselanhänger: ein blauer Topf mit Stickerei RELAX und ein grüner Topf mit Stickerei YOU WILL BE RICH, ergänzt durch Grußanhänger und Buchstabenperlen.",
+        "es": "Dos llaveros de peluche de árbol en maceta, una maceta azul bordada con RELAX y una maceta verde bordada con YOU WILL BE RICH, con etiquetas de buenos deseos y cuentas con letras."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/seasonal-gift-plush/potted-tree-plush-keychains-1.jpg"
+      ],
+      "source": "Company product photos"
+    },
+    {
+      "id": "hk-bee-costume-bunny-plush",
+      "slug": "bee-costume-bunny-plush",
+      "url": "https://yzplushtoys.com/products/plush-toys/bee-costume-bunny-plush/",
+      "category": "original",
+      "subtype": "original-animals",
+      "name": {
+        "en": "Bee bunny plush",
+        "zh": "蜜蜂装兔子毛绒玩偶",
+        "ja": "ミツバチ衣装うさぎぬいぐるみ",
+        "de": "Hasen-Plüschtier im Bienenkostüm",
+        "es": "Peluche de conejo con disfraz de abeja"
+      },
+      "summary": {
+        "en": "Cream long-pile rabbit plush in a black-and-yellow striped bee outfit with white plush wings.",
+        "zh": "奶油色长毛兔毛绒，穿黑黄条纹蜜蜂装，背后白色毛绒翅膀。",
+        "ja": "黒と黄色のストライプ柄ミツバチ衣装と白いぬいぐるみ羽根を着けたクリーム色ロングパイルのうさぎぬいぐるみ。",
+        "de": "Cremefarbenes Langflor-Hasen-Plüschtier im schwarz-gelb gestreiften Bienenkostüm mit weißen Plüschflügeln.",
+        "es": "Peluche de conejo color crema de pelo largo con disfraz de abeja a rayas negras y amarillas y alas blancas de peluche."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-toys/bee-costume-bunny-plush-1.jpg"
+      ],
+      "source": "Company product photos"
+    },
+    {
+      "id": "hk-gold-coin-cushion",
+      "slug": "gold-coin-cushion",
+      "url": "https://yzplushtoys.com/products/plush-home-textiles/gold-coin-cushion/",
+      "category": "home",
+      "subtype": "home-pillows",
+      "name": {
+        "en": "Gold coin cushion",
+        "zh": "金币造型抱枕",
+        "ja": "金貨型クッション",
+        "de": "Goldmünzen-Kissen",
+        "es": "Cojín de moneda dorada"
+      },
+      "summary": {
+        "en": "Round golden plush cushion shaped as a coin, with the character 钱 (\"money\") embossed in the center.",
+        "zh": "金币造型圆形金黄色绒面抱枕，中央压印“钱”字。",
+        "ja": "中央に「钱」（お金）の文字をエンボス加工した、金貨型の丸いゴールドぬいぐるみクッション。",
+        "de": "Rundes goldfarbenes Plüschkissen in Münzform mit dem zentral eingeprägten Schriftzeichen 钱 („Geld“).",
+        "es": "Cojín redondo de peluche dorado con forma de moneda y el carácter 钱 (\"dinero\") en relieve en el centro."
+      },
+      "attributes": [],
+      "images": [
+        "https://yzplushtoys.com/images/products/plush-home-textiles/gold-coin-cushion-1.jpg"
+      ],
+      "source": "Company product photos"
+    }
+  ]
+}

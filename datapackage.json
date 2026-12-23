@@ -1,0 +1,68 @@
+{
+ "name": "home-ka-plush-catalog",
+ "title": "Home Ka Crafts (Yangzhou Home Ka Crafts Co., Ltd.) — plush catalogue dataset",
+ "description": "6 product categories, 27 product types, and 70 styles (552 long-format CSV rows) from Yangzhou Home Ka Crafts Co., Ltd. (扬州居家嘉工艺品有限公司, brand Home Ka Crafts), Yangzhou, Jiangsu, China. Scope per ISO 9001: a manufacturer of plush toys, home pillows, blankets and craft gifts, and a supplier of slippers. Licence: not declared by the publisher (未声明许可). For reuse beyond reference and citation, contact Yangzhou Home Ka Crafts Co., Ltd.",
+ "homepage": "https://yzplushtoys.com/data/",
+ "version": "1cb57a027118",
+ "contributors": [
+  {
+   "title": "Yangzhou Home Ka Crafts Co., Ltd.",
+   "path": "https://yzplushtoys.com/",
+   "role": "publisher"
+  }
+ ],
+ "resources": [
+  {
+   "name": "catalogue",
+   "path": "home-ka-plush-catalog.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "entity",
+      "type": "string",
+      "description": "Record level: category, subtype, or item"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Stable identifier for the category, subtype, or style"
+     },
+     {
+      "name": "category",
+      "type": "string",
+      "description": "Parent category name in English"
+     },
+     {
+      "name": "attribute",
+      "type": "string",
+      "description": "Field name (name_en, name_zh, subtype, summary_en, summary_zh, size, color, weight, styles, image_N)"
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "description": "Recorded value"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source document reference (brochure page or product photos)"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Canonical URL or anchor on yzplushtoys.com"
+     }
+    ]
+   }
+  },
+  {
+   "name": "catalogue-json",
+   "path": "home-ka-plush-catalog.json",
+   "format": "json",
+   "mediatype": "application/json"
+  }
+ ]
+}
